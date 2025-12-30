@@ -1,0 +1,24 @@
+ModularAgent/
+├── api/
+│   ├── __init__.py
+│   ├── app.py
+│   ├── startup.py
+│   ├── queue.py
+│   ├── routes.py
+│   └── models.py
+├── llm/
+│   └── llm_wrapper.py
+├── agents/
+│   └── agent.py
+├── tools/
+│   ├── __init__.py
+│   ├── tool_base.py
+│   ├── file_tool.py
+│   ├── time_tool.py
+│   └── ...other tools...
+├── main.py            # optional
+├── run.py             # uvicorn entrypoint
+├── gguf/
+│   └── phi3.5-...gguf
+├── requirements.txt
+└── .venv/
